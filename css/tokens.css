@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Bugatti Chiron Super Sport · Flagship Design Tokens
+   Dual Polarity: Glacier Silver Gallery (#F5F6F8 / #FFFFFF)
+                × Wind-Tunnel Nocturne (#07090D / #0E1219)
+   Accents: Saddle Cognac (#B87A4B), Laminar Ice (#9FB8D1), Jet Orange (#E85D1A)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'BUGATTI Display';
+  src: url('../fonts/bugatti-display-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Mono';
+  src: url('../fonts/bugatti-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Dark Polarity · Wind-Tunnel Nocturne */
+  --bg-dark: #07090D;
+  --bg-dark-elev: #0E1219;
+  --bg-tunnel: #06080C;
+  --ink-light: #F5F6F8;
+  --ink-light-dim: rgba(245, 246, 248, 0.72);
+  --ink-light-muted: rgba(245, 246, 248, 0.46);
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --line-dark-strong: rgba(255, 255, 255, 0.34);
+
+  /* Light Polarity · Glacier Silver Gallery */
+  --bg-light: #F5F6F8;
+  --bg-light-pure: #FFFFFF;
+  --bg-light-card: #ECEEF2;
+  --ink-dark: #0C0E13;
+  --ink-dark-dim: rgba(12, 14, 19, 0.70);
+  --ink-dark-muted: rgba(12, 14, 19, 0.48);
+  --line-light: rgba(12, 14, 19, 0.12);
+  --line-light-strong: rgba(12, 14, 19, 0.30);
+
+  /* Active Defaults (Dark) */
+  --bg: var(--bg-dark);
+  --bg-elev: var(--bg-dark-elev);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --line-strong: var(--line-dark-strong);
+
+  /* Signature Accents */
+  --cognac: #B87A4B;
+  --cognac-bright: #D69E70;
+  --laminar: #9FB8D1;
+  --jet-orange: #E85D1A;
+  --jet-orange-soft: #FF7A38;
+
+  /* Typography */
+  --font-display: 'BUGATTI Display', 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-serif-cn: 'BUGATTI Display', 'Noto Serif SC', 'Songti SC', 'STSong', 'PingFang SC', serif;
+  --font-body: 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --font-mono: 'BUGATTI Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1320px;
+  --gutter: clamp(20px, 4.8vw, 76px);
+  --header-h: 68px;
+  --section-pad: clamp(72px, 10svh, 132px);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
